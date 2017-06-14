@@ -1,6 +1,8 @@
 # 一分钟学会jekyll建站
 jekyll是一个静态站点生成工具，你可以理解为通过markdown生成静态html的一种方法。
 
+**类似于python中通过sphinx把rst文档转换为html**
+
 Transform your plain text into static websites and blogs
 
 参考教程
@@ -23,3 +25,19 @@ gem install jekyll bundler
 ### 使用jekyll建立项目
 
 jekyll new
+
+bundle
+
+### 通过标记文本生成html
+
+(https://jekyllrb.com/docs/usage/)
+
+构建
+
+jekyll build
+
+本地服务器
+
+jekyll serve
+
+=> A development server will run at http://localhost:4000/
